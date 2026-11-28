@@ -12,7 +12,7 @@
       next.onload = function () {
         img.src = btn.dataset.src;
         img.alt = btn.dataset.alt;
-        url.textContent = 'localhost:8080/' + btn.dataset.path;
+        url.textContent = 'tango-cno8.onrender.com/' + btn.dataset.path;
         img.classList.remove('swap');
       };
       next.src = btn.dataset.src;

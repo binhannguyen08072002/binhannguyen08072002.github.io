@@ -187,6 +187,7 @@ code {
 .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px 40px; flex-wrap: wrap; margin-bottom: 36px; }
 .section-head > div:first-child { flex: 1 1 520px; }
 .head-links { display: flex; gap: 10px; flex-wrap: wrap; }
+.head-note { flex-basis: 100%; max-width: 25em; margin: 2px 0 0; font-size: 13px; line-height: 1.45; color: var(--ink-3); }
 .h3 { font-size: 20px; font-weight: 600; margin: 56px 0 20px; }
 
 /* ------------------------------------------------------------------ Ảnh Tango */
