@@ -279,7 +279,9 @@ code {
   content: ""; position: absolute; left: 2px; top: .62em;
   width: 6px; height: 6px; border-radius: 2px; background: var(--accent-fill);
 }
-@media (max-width: 860px) { .work { grid-template-columns: 1fr; } }
+.work-3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 960px) { .work-3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 860px) { .work, .work-3 { grid-template-columns: 1fr; } }
 
 .flow { list-style: none; counter-reset: step; display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; padding: 0; margin: 0; }
 .flow li {
