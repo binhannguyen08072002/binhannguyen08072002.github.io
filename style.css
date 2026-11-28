@@ -245,6 +245,23 @@ code {
   padding: 8px 11px; border-radius: 8px; background: var(--bg-alt); border: 1px solid var(--line);
 }
 .section.alt .chips li { background: var(--surface); }
+.chips.links li { padding: 0; }
+.chips.links a {
+  display: block; padding: 8px 11px; border-radius: 8px;
+  text-decoration: none; color: inherit; overflow-wrap: anywhere;
+}
+.chips.links a:hover { color: var(--accent); }
+.chips.links li:hover { border-color: var(--accent-fill); }
+.chips.modules { margin-top: 0; }
+.chips.modules li { font-family: var(--sans); font-size: 14px; }
+
+.sites { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.site-group {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px 22px;
+}
+.site-group h4 { font: 500 12px/1 var(--mono); color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; }
+.site-group .chips { margin-top: 14px; }
+@media (max-width: 860px) { .sites { grid-template-columns: 1fr; } }
 
 /* ------------------------------------------------------------------ Gobox */
 .meta { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
@@ -346,6 +363,7 @@ code {
 .timeline h3 span { color: var(--accent); }
 .timeline p:not(.when) { color: var(--ink-2); font-size: 15.5px; max-width: 52em; }
 .timeline .edu h3 { margin-bottom: 0; }
+.inline-link { color: var(--accent); text-underline-offset: 3px; white-space: nowrap; }
 @media (max-width: 640px) {
   .timeline li { grid-template-columns: 1fr; gap: 6px; padding: 22px 0; }
 }
