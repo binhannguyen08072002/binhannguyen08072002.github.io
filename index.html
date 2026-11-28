@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nguyễn Bình An · Fullstack Developer</title>
-  <meta name="description" content="Fullstack developer ở Hà Nội: Java Spring Boot, PHP Laravel, React, Next.js. Dự án Tango (Spring Boot, 45 test, CI/CD, đang chạy trên Render) và case study đồng bộ đơn hàng đa sàn ở Gobox.">
+  <meta name="description" content="Fullstack developer ở Hà Nội: Java Spring Boot, PHP Laravel, React, Next.js. Dự án Tango (Spring Boot, Spring Security, 61 test, CI/CD tự deploy lên Render) và case study đồng bộ đơn hàng đa sàn ở Gobox.">
   <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
 
@@ -68,14 +68,14 @@
           <dl class="facts">
             <div><dt>~2 năm</dt><dd>làm web với Laravel, Spring Boot, React</dd></div>
             <div><dt>~250</dt><dd>commit ở Gobox trong 6 tháng</dd></div>
-            <div><dt>45</dt><dd>test tự động trong Tango, chạy lại mỗi lần push</dd></div>
+            <div><dt>61</dt><dd>test tự động trong Tango, chạy lại mỗi lần push</dd></div>
           </dl>
         </div>
 
         <figure class="terminal" aria-label="Chạy test và gọi bản Tango đang chạy trên Render">
           <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>~/tango</span></div>
 <pre class="term-body"><code><span class="p">$</span> mvn -B verify
-<span class="m">[INFO]</span> Tests run: <b>45</b>, Failures: 0, Errors: 0, Skipped: 0
+<span class="m">[INFO]</span> Tests run: <b>61</b>, Failures: 0, Errors: 0, Skipped: 0
 <span class="m">[INFO]</span> <span class="ok">BUILD SUCCESS</span>
 
 <span class="p">$</span> APP=https://tango-cno8.onrender.com
@@ -97,7 +97,7 @@
             <h2 id="tango-title">Tango <span class="jp" lang="ja">単語</span></h2>
             <p class="sub">Web học tiếng Anh và tiếng Nhật: từ vựng, ngữ pháp, Kanji và luyện nghe, nói, đọc, viết.
               Tôi làm cả API Java 21 + Spring Boot lẫn giao diện AngularJS dùng được trên điện thoại, và đưa nó lên production
-              bằng CI/CD. Ban đầu làm ra để tự học tiếng Nhật.</p>
+              bằng CI/CD. Bản dùng thử mở cho mọi người xem và luyện; chỉ chủ app đăng nhập mới lưu được thay đổi.</p>
           </div>
           <div class="head-links">
             <a class="btn btn-primary" href="https://tango-cno8.onrender.com" target="_blank" rel="noopener">Dùng thử ↗</a>
@@ -157,23 +157,23 @@
             <span class="file">ApiExceptionHandler.java</span>
           </article>
           <article class="card">
-            <h4>45 test tự động</h4>
-            <p>Unit test cho thuật toán; integration test bằng MockMvc và H2: luồng ôn thẻ, nhập từ bỏ qua dòng trùng,
-              thông báo validate, chấm Kanji khi mất mạng. Trên CI có thêm test chạy migration trên PostgreSQL thật,
-              bắt chỗ lệch giữa entity và bảng trước khi lên production.</p>
-            <span class="file">PostgresMigrationTest.java</span>
+            <h4>Khách xem, chủ app sửa</h4>
+            <p>Spring Security: đọc mở cho mọi người, ghi dữ liệu cần đăng nhập. Session cookie <code>HttpOnly</code> kèm chống CSRF
+              kiểu SPA (AngularJS tự gửi token), mật khẩu chỉ lưu chuỗi băm BCrypt, sai nhiều lần thì khoá tạm.
+              Có test chạy server thật, đi đúng đường cookie và header của trình duyệt.</p>
+            <span class="file">SecurityConfig.java</span>
           </article>
           <article class="card">
-            <h4>Từ commit lên production</h4>
-            <p>Push lên <code>main</code> thì GitHub Actions chạy test, build image Docker (multi-stage, không chạy bằng root)
-              gắn nhãn theo commit và đẩy lên GHCR. Render chạy image đó với profile <code>prod</code>: cấu hình qua biến môi trường,
-              PostgreSQL trên Neon, Flyway quản lý bảng, health check qua Actuator. Quay về bản cũ chỉ cần đổi nhãn image.</p>
+            <h4>Tự deploy, hỏng thì tự quay lại</h4>
+            <p>Push lên <code>main</code>: chạy 61 test (có PostgreSQL thật), build image Docker gắn nhãn theo commit, gọi Render
+              deploy đúng image đó, chờ <code>/actuator/info</code> báo bản mới rồi smoke test từ bên ngoài.
+              Qua thì gắn nhãn <code>production</code>; hỏng thì tự deploy lại bản tốt trước đó.</p>
             <span class="file">.github/workflows/ci.yml</span>
           </article>
         </div>
 
         <ul class="chips" aria-label="Công nghệ dùng trong Tango">
-          <li>Java 21</li><li>Spring Boot 4.1</li><li>Spring Data JPA</li><li>PostgreSQL</li><li>Flyway</li><li>AngularJS 1.8</li>
+          <li>Java 21</li><li>Spring Boot 4.1</li><li>Spring Security</li><li>Spring Data JPA</li><li>PostgreSQL</li><li>Flyway</li><li>AngularJS 1.8</li>
           <li>Web Speech API</li><li>Docker</li><li>GitHub Actions</li><li>Render</li>
         </ul>
       </div>
