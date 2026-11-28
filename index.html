@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nguyễn Bình An · Backend Developer</title>
+  <meta name="description" content="Backend developer ở Hà Nội: Java Spring Boot, PHP Laravel. Dự án Tango (Spring Boot, 43 test, Docker, CI) và case study đồng bộ đơn hàng đa sàn ở Gobox.">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+
+  <!-- Thay binhannguyen08072002 bằng tên tài khoản GitHub (cả file này có nhiều chỗ, dùng Find & Replace) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://binhannguyen08072002.github.io/">
+  <meta property="og:title" content="Nguyễn Bình An · Backend Developer">
+  <meta property="og:description" content="Java Spring Boot, PHP Laravel. Dự án Tango và case study đồng bộ đơn hàng đa sàn.">
+  <meta property="og:image" content="https://binhannguyen08072002.github.io/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Bỏ qua, tới nội dung</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Về đầu trang">
+        <span class="mark" aria-hidden="true">BA</span>
+        <span class="brand-name">Nguyễn Bình An</span>
+      </a>
+      <nav class="nav" aria-label="Mục chính">
+        <a href="#du-an">Dự án</a>
+        <a href="#gobox">Case study</a>
+        <a href="#kinh-nghiem">Kinh nghiệm</a>
+        <a href="#ky-nang">Kỹ năng</a>
+        <a class="nav-cta" href="#lien-he">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== Mở đầu ============================== -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="status"><span class="dot" aria-hidden="true"></span>Đang tìm vị trí backend · Hà Nội</p>
+          <h1>Nguyễn Bình An</h1>
+          <p class="role">Backend Developer · Java Spring Boot · PHP Laravel</p>
+          <p class="lead">
+            Tôi làm backend: REST API, job chạy nền, đồng bộ dữ liệu với API bên thứ ba và thiết kế database.
+            Khoảng 2 năm làm web, từ ERP quản lý kho cho người bán đa sàn đến CMS cho các tòa soạn báo điện tử.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#du-an">Xem dự án</a>
+            <a class="btn" href="https://github.com/binhannguyen08072002" target="_blank" rel="noopener">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+              GitHub
+            </a>
+            <a class="btn" href="cv.pdf" data-cv download>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Tải CV
+            </a>
+          </div>
+          <dl class="facts">
+            <div><dt>~2 năm</dt><dd>làm web với Laravel, Spring Boot, React</dd></div>
+            <div><dt>~250</dt><dd>commit ở Gobox trong 6 tháng</dd></div>
+            <div><dt>43</dt><dd>test tự động trong dự án Tango</dd></div>
+          </dl>
+        </div>
+
+        <figure class="terminal" aria-label="Chạy test và khởi động dự án Tango">
+          <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>~/tango</span></div>
+<pre class="term-body"><code><span class="p">$</span> mvn -B verify
+<span class="m">[INFO]</span> Tests run: <b>43</b>, Failures: 0, Errors: 0, Skipped: 0
+<span class="m">[INFO]</span> <span class="ok">BUILD SUCCESS</span>
+
+<span class="p">$</span> java -jar target/tango-1.0.0.jar
+<span class="m">INFO</span>  Started TangoApplication in 14.6 seconds
+
+<span class="p">$</span> curl -s localhost:8080/api/kanji | jq length
+103
+<span class="p">$</span> <span class="cursor" aria-hidden="true"></span></code></pre>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================== Tango ============================== -->
+    <section class="section" id="du-an" aria-labelledby="tango-title">
+      <div class="wrap">
+        <p class="eyebrow">01 · Dự án cá nhân</p>
+        <div class="section-head">
+          <div>
+            <h2 id="tango-title">Tango <span class="jp" lang="ja">単語</span></h2>
+            <p class="sub">Web học tiếng Anh và tiếng Nhật: từ vựng, ngữ pháp, Kanji và luyện nghe, nói, đọc, viết.
+              Backend Java 21 + Spring Boot, giao diện AngularJS. Tôi làm ra để tự học tiếng Nhật.</p>
+          </div>
+          <div class="head-links">
+            <a class="btn btn-primary" href="https://github.com/binhannguyen08072002/tango" target="_blank" rel="noopener">Mã nguồn ↗</a>
+            <a class="btn" href="https://github.com/binhannguyen08072002/tango/blob/main/deploy/HUONG-DAN-DEPLOY-MAY-AO.md" target="_blank" rel="noopener">Cách deploy ↗</a>
+          </div>
+        </div>
+
+        <div class="showcase">
+          <div class="browser">
+            <div class="browser-bar" aria-hidden="true">
+              <i></i><i></i><i></i>
+              <span class="url" data-url>localhost:8080/#/review</span>
+            </div>
+            <img data-shot src="assets/tango-review.webp" width="1600" height="1000"
+                 alt="Màn Ôn tập của Tango: thẻ chữ 水 (みず, nước) kèm câu ví dụ">
+          </div>
+          <img class="phone" src="assets/tango-mobile.webp" width="600" height="1298" loading="lazy"
+               alt="Màn Ôn tập trên điện thoại, có thanh điều hướng dưới cùng">
+        </div>
+
+        <div class="tabs" role="group" aria-label="Chọn ảnh màn hình">
+          <button type="button" aria-pressed="true" data-src="assets/tango-review.webp" data-path="#/review"
+                  data-alt="Màn Ôn tập của Tango: thẻ chữ 水 (みず, nước) kèm câu ví dụ">Ôn tập SM-2</button>
+          <button type="button" aria-pressed="false" data-src="assets/tango-kanji-write.webp" data-path="#/kanji/practice"
+                  data-alt="Luyện viết Kanji: ô tự viết bên trái, chữ 四 chuẩn với thứ tự 5 nét bên phải">Luyện viết Kanji</button>
+          <button type="button" aria-pressed="false" data-src="assets/tango-kanji.webp" data-path="#/kanji"
+                  data-alt="Sổ Kanji: lưới 103 chữ Hán N5 kèm âm Hán Việt và nghĩa">Sổ Kanji</button>
+          <button type="button" aria-pressed="false" data-src="assets/tango-dashboard.webp" data-path="#/"
+                  data-alt="Trang Tổng quan: mục tiêu ngày, số thẻ cần học, tiến độ 4 kỹ năng 7 ngày qua">Tổng quan</button>
+        </div>
+
+        <h3 class="h3">Điểm kỹ thuật</h3>
+        <div class="cards">
+          <article class="card">
+            <h4>Ôn tập ngắt quãng SM-2</h4>
+            <p>Viết thành hàm thuần, không phụ thuộc Spring, có 8 unit test: hệ số dễ không xuống dưới 1,3, khoảng cách có trần 10 năm.
+              Từ vựng, ngữ pháp và Kanji dùng chung lớp cha <code>@MappedSuperclass</code> nên một màn ôn xử lý cả ba.</p>
+            <span class="file">SrsScheduler.java</span>
+          </article>
+          <article class="card">
+            <h4>Gọi dịch vụ ngoài có cache và dự phòng</h4>
+            <p>Thứ tự nét chữ Hán lấy từ KanjiVG, có nguồn dự phòng. Cache ra đĩa bằng file tạm rồi <code>ATOMIC_MOVE</code>,
+              không bao giờ để lại file hỏng. Mất mạng thì trả 503, giao diện chuyển sang tự chấm, phần còn lại vẫn chạy.</p>
+            <span class="file">KanjiStrokeService.java</span>
+          </article>
+          <article class="card">
+            <h4>Nâng cấp dữ liệu mẫu không mất dữ liệu người dùng</h4>
+            <p>Bản mới có dữ liệu mẫu tốt hơn thì so từng mục với bản cũ: mục chưa sửa được cập nhật, mục người dùng đã sửa giữ nguyên,
+              tiến độ ôn tập không đổi. Có integration test riêng cho trường hợp này.</p>
+            <span class="file">DataSeeder.java</span>
+          </article>
+          <article class="card">
+            <h4>API tách lớp, lỗi trả về thống nhất</h4>
+            <p>Controller → Service → Repository, 19 DTO dạng <code>record</code>, validate bằng <code>@Valid</code>.
+              <code>@RestControllerAdvice</code> đổi mọi lỗi thành JSON cùng một dạng với đúng mã 400, 404, 503. 17 truy vấn <code>@Query</code>, có phân trang.</p>
+            <span class="file">ApiExceptionHandler.java</span>
+          </article>
+          <article class="card">
+            <h4>43 test tự động</h4>
+            <p>Unit test cho thuật toán; integration test bằng MockMvc và H2 in-memory: luồng ôn thẻ, nhập từ bỏ qua dòng trùng,
+              thông báo validate, chấm Kanji khi mất mạng.</p>
+            <span class="file">src/test/</span>
+          </article>
+          <article class="card">
+            <h4>Đóng gói và CI</h4>
+            <p>Docker multi-stage, chạy bằng user không phải root, dữ liệu nằm trong volume. GitHub Actions chạy test rồi build image mỗi lần push.
+              Có hướng dẫn chạy sau Nginx + systemd trên Ubuntu và bản desktop Windows đóng gói bằng <code>jpackage</code>.</p>
+            <span class="file">.github/workflows/ci.yml</span>
+          </article>
+        </div>
+
+        <ul class="chips" aria-label="Công nghệ dùng trong Tango">
+          <li>Java 21</li><li>Spring Boot 4.1</li><li>Spring Data JPA</li><li>H2</li><li>AngularJS 1.8</li>
+          <li>Web Speech API</li><li>Docker</li><li>GitHub Actions</li><li>Nginx</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== Gobox ============================== -->
+    <section class="section alt" id="gobox" aria-labelledby="gobox-title">
+      <div class="wrap">
+        <p class="eyebrow">02 · Case study công việc</p>
+        <div class="section-head">
+          <div>
+            <h2 id="gobox-title">Gobox: đồng bộ đơn hàng đa sàn</h2>
+            <p class="sub">ERP và quản lý kho cho người bán trên Shopee, Lazada, TikTok Shop, Pancake. Code thuộc công ty nên tôi viết
+              case study: bài toán, thiết kế và phần tôi trực tiếp làm. Đoạn code minh hoạ là mã giả viết lại.</p>
+          </div>
+          <div class="head-links">
+            <a class="btn btn-primary" href="https://github.com/binhannguyen08072002/gobox-case-study" target="_blank" rel="noopener">Đọc case study ↗</a>
+          </div>
+        </div>
+
+        <dl class="meta">
+          <div><dt>Thời gian</dt><dd>04/2026 – 09/2026</dd></div>
+          <div><dt>Vai trò</dt><dd>Fullstack, thiên backend</dd></div>
+          <div><dt>Team</dt><dd>6 người, review qua pull request</dd></div>
+          <div><dt>Stack</dt><dd>Laravel 12, MySQL/MariaDB, Redis, Horizon, React</dd></div>
+        </dl>
+
+        <h3 class="h3">Luồng đồng bộ đơn hoàn (tính năng tôi làm từ đầu)</h3>
+        <ol class="flow">
+          <li><b>Bấm đồng bộ hoặc cron</b><span>người dùng chạy trong batch có tiến độ; cron chạy tuần tự</span></li>
+          <li><b>Khoá Redis theo shop</b><span>bấm hai lần thì lần sau bị từ chối; tự nhả sau 20 phút</span></li>
+          <li><b>Job trang N</b><span>gọi API sàn một trang; bị chặn 429 thì chờ rồi thử lại</span></li>
+          <li><b>Chia 10 bản ghi một job</b><span>lỗi ở đâu chỉ chạy lại chỗ đó</span></li>
+          <li><b>Upsert</b><span>trên <code>UNIQUE(sàn, mã đơn hoàn)</code>: chạy lại bao lần kết quả vẫn vậy</span></li>
+        </ol>
+        <p class="flow-note">Còn trang và chưa quá 200 trang thì job tự đẩy job cho trang N+1. Mức 200 chặn trường hợp API sàn lỗi và báo "còn trang" mãi.</p>
+
+        <div class="split">
+          <div class="cards cards-2">
+            <article class="card">
+              <h4>Bị sàn chặn vì gọi quá nhanh</h4>
+              <p>Hàm thử lại riêng: nghe theo <code>Retry-After</code> của sàn (tối đa 30 giây), không có thì lùi 2 → 4 → 8 giây cộng ngẫu nhiên,
+                tối đa 3 lần. Lỗi 4xx khác thì dừng ngay vì gửi lại vẫn sai. Có test giả lập lần đầu bị chặn, lần sau thành công.</p>
+            </article>
+            <article class="card">
+              <h4>Nhiều worker cùng cập nhật một đơn</h4>
+              <p>Mỗi lần cập nhật lại gửi webhook cho đối tác, chạy hai lần là gửi trùng. Cách làm: khoá Redis theo đơn,
+                <strong>đọc lại đơn sau khi có khoá</strong> rồi kiểm tra điều kiện lần hai.</p>
+            </article>
+            <article class="card">
+              <h4>API giới hạn 100 request/phút</h4>
+              <p>Lệnh backfill đọc đơn bằng <code>chunkById</code> (không dùng OFFSET vì đang sửa chính các dòng đang lọc), gửi song song bằng
+                <code>Http::pool</code> và giãn nhịp đều theo <code>--rpm</code>. 2.000 đơn chạy khoảng 20 phút, không bị chặn.</p>
+            </article>
+            <article class="card">
+              <h4>Bảng lịch sử trạng thái đơn</h4>
+              <p>Tôi thiết kế <code>order_times</code>: mỗi lần đổi trạng thái là một dòng, <code>UNIQUE(order_id, status)</code> ghi bằng
+                <code>insertOrIgnore</code>, <code>INDEX(status, date_time)</code> cho lọc và báo cáo. Thêm trạng thái mới không phải ALTER bảng đơn rất lớn.</p>
+            </article>
+            <article class="card">
+              <h4>Lỗ hổng IDOR tự phát hiện</h4>
+              <p>Trang chi tiết đơn hoàn chỉ kiểm tra nhóm quyền, đổi <code>id</code> trên URL là xem được đơn người khác.
+                Sửa Policy để so chủ bản ghi với phạm vi của người dùng, chặn thêm ca nhân viên chưa chọn team.</p>
+            </article>
+            <article class="card">
+              <h4>Hiệu năng</h4>
+              <p>Bỏ truy vấn N+1 khi trả danh sách đơn (50 đơn thêm 50 truy vấn) bằng dữ liệu eager load sẵn.
+                Ô chọn kho tải toàn bộ danh sách được đổi sang tìm kiếm từ xa có phân trang và debounce.</p>
+            </article>
+          </div>
+
+          <figure class="code">
+            <figcaption>Thử lại khi bị chặn (mã giả)</figcaption>
+<pre><code><span class="k">lặp tối đa</span> 3 lần:
+  gọi API
+  thành công     <span class="a">→</span> trả kết quả
+  4xx khác 429   <span class="a">→</span> ném lỗi luôn
+  429 bị chặn    <span class="a">→</span> chờ Retry-After (≤ 30s)
+                   không có: 2s → 4s → 8s
+                   + vài trăm ms ngẫu nhiên
+<span class="k">quá 3 lần</span>        <span class="a">→</span> ném lỗi cho job</code></pre>
+          </figure>
+        </div>
+
+        <p class="team-note">Case study ghi riêng phần do team xây sẵn mà tôi dùng lại: adapter từng sàn, service nhận webhook,
+          thử lại ở tầng HTTP, chống job trùng trong hàng đợi, hạ tầng và deploy.</p>
+      </div>
+    </section>
+
+    <!-- ============================== Dự án khác ============================== -->
+    <section class="section" aria-labelledby="other-title">
+      <div class="wrap">
+        <p class="eyebrow">03 · Dự án khác</p>
+        <article class="other">
+          <div>
+            <h2 id="other-title" class="h2-sm">Website đặt đồ ăn</h2>
+            <p class="muted">Đồ án tốt nghiệp · 03/2024 – 05/2024</p>
+            <p>API Laravel theo Service và Repository Pattern, xác thực JWT/Sanctum, phân quyền quản trị bằng Spatie.
+              Giao diện Next.js (App Router), Redux Toolkit, MUI. Giỏ hàng tính giá động theo size, topping, loại đế, loại viền.
+              Deploy backend trên Render, frontend trên Vercel.</p>
+            <ul class="chips"><li>Laravel</li><li>Next.js</li><li>Redux Toolkit</li><li>PostgreSQL</li><li>Docker</li><li>Cloudinary</li></ul>
+          </div>
+          <a class="btn" href="https://doandatdoancuaan.vercel.app" target="_blank" rel="noopener">Xem demo ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================== Kinh nghiệm ============================== -->
+    <section class="section alt" id="kinh-nghiem" aria-labelledby="exp-title">
+      <div class="wrap">
+        <p class="eyebrow">04 · Kinh nghiệm</p>
+        <h2 id="exp-title">Kinh nghiệm làm việc</h2>
+        <ol class="timeline">
+          <li>
+            <p class="when">04/2026 – 09/2026</p>
+            <div>
+              <h3>Fullstack Developer · <span>Gobox</span></h3>
+              <p>ERP và quản lý kho (WMS) cho người bán đa sàn. Đồng bộ đơn với Shopee, TikTok Shop, Lazada, Pancake và GoShip qua API và webhook;
+                job đồng bộ chạy trên Redis queue; module hàng hoàn; báo cáo nhập xuất kho kèm xuất Excel; phân quyền nhân viên theo shop.</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">02/2025 – 04/2026</p>
+            <div>
+              <h3>Backend Developer (PHP) · <span>Explus</span></h3>
+              <p>CMS và website cho 5 tòa soạn: danviet.vn, vietnamfinance.vn, tapchiketoankiemtoan.vn, doanhnghiepvadautu.info.vn, ifactonline.com.
+                Tối ưu truy vấn và cache cho trang nhiều truy cập, SEO kỹ thuật, theo dõi log và sửa lỗi production.</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">06/2024 – 12/2024</p>
+            <div>
+              <h3>Thực tập Java Developer · <span>TND</span></h3>
+              <p>Hệ thống tiếp công dân: REST API Spring Boot, Spring Security (JWT), Spring Data JPA trả DTO và phân trang;
+                thông báo thời gian thực qua WebSocket; màn hình Angular.</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">08/2023 – 02/2024</p>
+            <div>
+              <h3>Thực tập Fullstack · <span>Vitex Asia</span></h3>
+              <p>Hệ thống đặt lịch họp nội bộ: API CRUD bằng Laravel, giao diện Next.js dựng từ Figma.</p>
+            </div>
+          </li>
+          <li class="edu">
+            <p class="when">2020 – 2024</p>
+            <div>
+              <h3>Công nghệ thông tin · <span>Đại học Giao thông Vận tải</span></h3>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== Kỹ năng ============================== -->
+    <section class="section" id="ky-nang" aria-labelledby="skills-title">
+      <div class="wrap">
+        <p class="eyebrow">05 · Kỹ năng</p>
+        <h2 id="skills-title">Kỹ năng</h2>
+        <dl class="skills">
+          <div><dt>Backend</dt><dd>Java, Spring Boot (Web MVC, Data JPA, Security), PHP, Laravel, REST API, queue và job chạy nền</dd></div>
+          <div><dt>Database</dt><dd>MySQL, MariaDB, PostgreSQL, Redis, H2</dd></div>
+          <div><dt>Frontend</dt><dd>React, TypeScript, Next.js, Angular, AngularJS</dd></div>
+          <div><dt>Hạ tầng</dt><dd>Git, Docker, GitHub Actions, Linux (Ubuntu), Nginx, systemd</dd></div>
+          <div><dt>AI</dt><dd>Claude Code, ChatGPT, Gemini</dd></div>
+        </dl>
+
+        <!-- ✍️ Đọc lại 3 ý này cho đúng cách bạn làm, giữ khớp với mục "Dùng AI trong dự án" trong README của Tango. -->
+        <h3 class="h3">Làm việc với AI</h3>
+        <div class="cards cards-3">
+          <article class="card">
+            <h4>Dùng hằng ngày</h4>
+            <p>Claude Code để viết code, đọc hiểu codebase lạ và học công nghệ mới nhanh hơn.</p>
+          </article>
+          <article class="card">
+            <h4>Tôi giữ phần quyết định</h4>
+            <p>Tính năng làm gì, dữ liệu lưu thế nào, chia lớp ra sao là việc của tôi. AI viết theo yêu cầu đã rõ.</p>
+          </article>
+          <article class="card">
+            <h4>Kiểm trước khi giữ</h4>
+            <p>Đọc lại từng thay đổi, chạy thử. Phần dễ sai như thuật toán hay nâng cấp dữ liệu phải có test chặn.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== Liên hệ ============================== -->
+    <section class="contact" id="lien-he" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Liên hệ</h2>
+        <p class="sub">Tôi đang tìm vị trí Backend Developer ở Hà Nội. Cần thêm thông tin hay muốn xem code, cứ email cho tôi.</p>
+        <a class="mail" href="mailto:binhannguyen08072002@gmail.com">binhannguyen08072002@gmail.com</a>
+        <div class="actions">
+          <a class="btn" href="https://github.com/binhannguyen08072002" target="_blank" rel="noopener">github.com/binhannguyen08072002 ↗</a>
+          <a class="btn" href="cv.pdf" data-cv download>Tải CV</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Nguyễn Bình An · Trang tĩnh viết bằng HTML và CSS, chạy trên GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
