@@ -263,6 +263,24 @@ code {
   .meta div + div { border-top: 1px solid var(--line); }
 }
 
+.work { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.work-group {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px 22px 18px;
+}
+.work-group h4 { font-size: 16.5px; font-weight: 600; margin-bottom: 12px; }
+.work-group h4 span {
+  margin-left: 6px; padding: 3px 8px; border-radius: 999px; vertical-align: 2px;
+  font: 500 11.5px/1 var(--mono); color: var(--accent); background: var(--accent-soft);
+}
+.work-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.work-group li { position: relative; padding-left: 18px; color: var(--ink-2); font-size: 15px; line-height: 1.55; }
+.work-group li::before {
+  content: ""; position: absolute; left: 2px; top: .62em;
+  width: 6px; height: 6px; border-radius: 2px; background: var(--accent-fill);
+}
+@media (max-width: 860px) { .work { grid-template-columns: 1fr; } }
+
 .flow { list-style: none; counter-reset: step; display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; padding: 0; margin: 0; }
 .flow li {
   counter-increment: step; position: relative;

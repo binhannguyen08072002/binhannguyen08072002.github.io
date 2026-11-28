@@ -33,7 +33,7 @@
       </a>
       <nav class="nav" aria-label="Mục chính">
         <a href="#du-an">Dự án</a>
-        <a href="#gobox">Case study</a>
+        <a href="#gobox">Gobox</a>
         <a href="#kinh-nghiem">Kinh nghiệm</a>
         <a href="#ky-nang">Kỹ năng</a>
         <a class="nav-cta" href="#lien-he">Liên hệ</a>
@@ -177,12 +177,13 @@
     <!-- ============================== Gobox ============================== -->
     <section class="section alt" id="gobox" aria-labelledby="gobox-title">
       <div class="wrap">
-        <p class="eyebrow">02 · Case study công việc</p>
+        <p class="eyebrow">02 · Công việc thực tế</p>
         <div class="section-head">
           <div>
-            <h2 id="gobox-title">Gobox: đồng bộ đơn hàng đa sàn</h2>
-            <p class="sub">ERP và quản lý kho cho người bán trên Shopee, Lazada, TikTok Shop, Pancake. Code thuộc công ty nên tôi viết
-              case study: bài toán, thiết kế và phần tôi trực tiếp làm. Đoạn code minh hoạ là mã giả viết lại.</p>
+            <h2 id="gobox-title">Gobox: ERP và kho cho người bán đa sàn</h2>
+            <p class="sub">Hệ thống quản lý bán hàng và kho cho người bán trên Shopee, Lazada, TikTok Shop, Pancake.
+              Tôi làm fullstack, thiên backend Laravel, khoảng 250 commit trong 6 tháng. Code thuộc công ty nên phần dưới là
+              danh sách việc tôi làm và case study kỹ thuật; đoạn code minh hoạ là mã giả viết lại.</p>
           </div>
           <div class="head-links">
             <a class="btn btn-primary" href="https://github.com/binhannguyen08072002/gobox-case-study" target="_blank" rel="noopener">Đọc case study ↗</a>
@@ -196,7 +197,46 @@
           <div><dt>Stack</dt><dd>Laravel 12, MySQL/MariaDB, Redis, Horizon, React</dd></div>
         </dl>
 
-        <h3 class="h3">Luồng đồng bộ đơn hoàn (tính năng tôi làm từ đầu)</h3>
+        <h3 class="h3">Những việc tôi làm</h3>
+        <div class="work">
+          <article class="work-group">
+            <h4>Hàng hoàn <span>tôi làm từ đầu</span></h4>
+            <ul>
+              <li>Job đồng bộ đơn hoàn và trả hàng từ các sàn, lưu dữ liệu, API có phân quyền</li>
+              <li>Màn danh sách đơn hoàn: lọc, sắp xếp, xem chi tiết, tranh chấp và bằng chứng của shop</li>
+              <li>Dashboard thống kê hàng hoàn theo sàn, theo lý do, theo thời gian; gộp màn "Hàng hoàn" và "Trả hàng hoàn tiền" làm một</li>
+              <li>Màn xử lý hàng hoàn cho kho: ghi nhận sự vụ (lỗi, thiếu, sai hàng), gán người xử lý, cây trạng thái bằng enum, xuất Excel theo người xử lý</li>
+            </ul>
+          </article>
+          <article class="work-group">
+            <h4>Kho (WMS)</h4>
+            <ul>
+              <li>Sơ đồ kệ hàng trực quan: thêm kích thước vị trí bằng migration, vẽ sơ đồ để nhân viên thấy hàng nằm ở ô nào trên kệ</li>
+              <li>Báo cáo đơn chậm lấy hàng và hiệu suất nhân viên kho (lọc theo SKU, nguồn, kho); bấm vào số đơn để ra danh sách đơn đó</li>
+              <li>Ô chọn kho đổi sang tìm kiếm từ xa có phân trang; xuất Excel vị trí kho theo từng lô 10 trang</li>
+            </ul>
+          </article>
+          <article class="work-group">
+            <h4>Đơn hàng và sản phẩm</h4>
+            <ul>
+              <li>Sửa thông tin sản phẩm hàng loạt qua Excel: Form Request để validate, enum liệt kê các trường được sửa, logic nằm trong service</li>
+              <li>Thẻ đơn hàng: theo góp ý review, chuyển phần ghi dữ liệu về tầng Repository; thêm quyền nâng cao và màn quản lý thẻ</li>
+              <li>Tách lưu giá trị khai báo (dùng tính bảo hiểm) khỏi tổng tiền đơn, sửa lỗi mất khai giá</li>
+              <li>Ánh xạ trạng thái của Pancake, GoShip, Shopee, TikTok sang trạng thái chung kèm mốc thời gian, viết tài liệu ánh xạ</li>
+              <li>Thiết kế bảng lịch sử trạng thái đơn; lệnh backfill lịch sử vận chuyển từ GoShip</li>
+            </ul>
+          </article>
+          <article class="work-group">
+            <h4>Chất lượng và bảo mật</h4>
+            <ul>
+              <li>Viết hoặc sửa 16 file test PHPUnit: repository, service, job, policy phân quyền, thử lại khi bị chặn, dịch lỗi của sàn</li>
+              <li>Tự phát hiện và vá lỗ hổng IDOR; bỏ truy vấn N+1 ở danh sách đơn</li>
+              <li>Mỗi việc là một ticket, làm trên nhánh riêng, pull request được review rồi mới merge</li>
+            </ul>
+          </article>
+        </div>
+
+        <h3 class="h3">Case study: luồng đồng bộ đơn hoàn</h3>
         <ol class="flow">
           <li><b>Bấm đồng bộ hoặc cron</b><span>người dùng chạy trong batch có tiến độ; cron chạy tuần tự</span></li>
           <li><b>Khoá Redis theo shop</b><span>bấm hai lần thì lần sau bị từ chối; tự nhả sau 20 phút</span></li>
